@@ -1,0 +1,1206 @@
+{
+  "revenue": {
+    "zh": "营业收入",
+    "en": "Revenue",
+    "unit": "usd_millions",
+    "category": "income",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别营业收入的财年变化和合并财务结构。",
+    "limitations": "财年披露和可比性说明见原始数据来源。",
+    "sources": [
+      "revenue"
+    ],
+    "statement_name": "合并利润表及附注"
+  },
+  "cost_of_revenue": {
+    "zh": "营业成本",
+    "en": "Cost of revenue",
+    "unit": "usd_millions",
+    "category": "income",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别营业成本的财年变化和合并财务结构。",
+    "limitations": "财年披露和可比性说明见原始数据来源。",
+    "sources": [
+      "cost_of_revenue"
+    ],
+    "statement_name": "合并利润表及附注"
+  },
+  "gross_profit": {
+    "zh": "毛利润",
+    "en": "Gross profit",
+    "unit": "usd_millions",
+    "category": "income",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别毛利润的财年变化和合并财务结构。",
+    "limitations": "财年披露和可比性说明见原始数据来源。",
+    "sources": [
+      "gross_profit"
+    ],
+    "statement_name": "合并利润表及附注"
+  },
+  "research_and_development": {
+    "zh": "研发费用",
+    "en": "Research and development",
+    "unit": "usd_millions",
+    "category": "income",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别研发费用的财年变化和合并财务结构。",
+    "limitations": "财年披露和可比性说明见原始数据来源。",
+    "sources": [
+      "research_and_development"
+    ],
+    "statement_name": "合并利润表及附注"
+  },
+  "sales_and_marketing": {
+    "zh": "销售与营销费用",
+    "en": "Sales and marketing",
+    "unit": "usd_millions",
+    "category": "income",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别销售与营销费用的财年变化和合并财务结构。",
+    "limitations": "财年披露和可比性说明见原始数据来源。",
+    "sources": [
+      "sales_and_marketing"
+    ],
+    "statement_name": "合并利润表及附注"
+  },
+  "general_and_administrative": {
+    "zh": "一般及行政费用",
+    "en": "General and administrative",
+    "unit": "usd_millions",
+    "category": "income",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别一般及行政费用的财年变化和合并财务结构。",
+    "limitations": "财年披露和可比性说明见原始数据来源。",
+    "sources": [
+      "general_and_administrative"
+    ],
+    "statement_name": "合并利润表及附注"
+  },
+  "restructuring_expense": {
+    "zh": "减值及重组费用",
+    "en": "Impairment and restructuring",
+    "unit": "usd_millions",
+    "category": "income",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别减值及重组费用的财年变化和合并财务结构。",
+    "limitations": "财年披露和可比性说明见原始数据来源。",
+    "sources": [
+      "restructuring_expense"
+    ],
+    "statement_name": "合并利润表及附注"
+  },
+  "operating_income": {
+    "zh": "营业利润",
+    "en": "Operating income",
+    "unit": "usd_millions",
+    "category": "income",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别营业利润的财年变化和合并财务结构。",
+    "limitations": "财年披露和可比性说明见原始数据来源。",
+    "sources": [
+      "operating_income"
+    ],
+    "statement_name": "合并利润表及附注"
+  },
+  "other_income": {
+    "zh": "其他收益（费用）净额",
+    "en": "Other income (expense), net",
+    "unit": "usd_millions",
+    "category": "income",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别其他收益（费用）净额的财年变化和合并财务结构。",
+    "limitations": "财年披露和可比性说明见原始数据来源。",
+    "sources": [
+      "other_income"
+    ],
+    "statement_name": "合并利润表及附注"
+  },
+  "pretax_income": {
+    "zh": "税前利润",
+    "en": "Income before income taxes",
+    "unit": "usd_millions",
+    "category": "income",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别税前利润的财年变化和合并财务结构。",
+    "limitations": "财年披露和可比性说明见原始数据来源。",
+    "sources": [
+      "pretax_income"
+    ],
+    "statement_name": "合并利润表及附注"
+  },
+  "income_tax": {
+    "zh": "所得税费用",
+    "en": "Income tax expense",
+    "unit": "usd_millions",
+    "category": "income",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别所得税费用的财年变化和合并财务结构。",
+    "limitations": "财年披露和可比性说明见原始数据来源。",
+    "sources": [
+      "income_tax"
+    ],
+    "statement_name": "合并利润表及附注"
+  },
+  "net_income": {
+    "zh": "净利润",
+    "en": "Net income",
+    "unit": "usd_millions",
+    "category": "income",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别净利润的财年变化和合并财务结构。",
+    "limitations": "财年披露和可比性说明见原始数据来源。",
+    "sources": [
+      "net_income"
+    ],
+    "statement_name": "合并利润表及附注"
+  },
+  "interest_expense": {
+    "zh": "利息费用",
+    "en": "Interest expense",
+    "unit": "usd_millions",
+    "category": "income",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别利息费用的财年变化和合并财务结构。",
+    "limitations": "取其他收益（费用）附注所列利息费用，按正值记录，并保留公司在同一行列示的融资租赁利息。",
+    "sources": [
+      "interest_expense"
+    ],
+    "statement_name": "合并利润表及附注"
+  },
+  "assets": {
+    "zh": "总资产",
+    "en": "Total assets",
+    "unit": "usd_millions",
+    "category": "balance",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别总资产的财年变化和合并财务结构。",
+    "limitations": "财年披露和可比性说明见原始数据来源。",
+    "sources": [
+      "assets"
+    ],
+    "statement_name": "合并资产负债表"
+  },
+  "current_assets": {
+    "zh": "流动资产",
+    "en": "Current assets",
+    "unit": "usd_millions",
+    "category": "balance",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别流动资产的财年变化和合并财务结构。",
+    "limitations": "财年披露和可比性说明见原始数据来源。",
+    "sources": [
+      "current_assets"
+    ],
+    "statement_name": "合并资产负债表"
+  },
+  "cash_and_equivalents": {
+    "zh": "现金及现金等价物",
+    "en": "Cash and cash equivalents",
+    "unit": "usd_millions",
+    "category": "balance",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别现金及现金等价物的财年变化和合并财务结构。",
+    "limitations": "财年披露和可比性说明见原始数据来源。",
+    "sources": [
+      "cash_and_equivalents"
+    ],
+    "statement_name": "合并资产负债表"
+  },
+  "short_term_investments": {
+    "zh": "短期投资",
+    "en": "Short-term investments",
+    "unit": "usd_millions",
+    "category": "balance",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别短期投资的财年变化和合并财务结构。",
+    "limitations": "财年披露和可比性说明见原始数据来源。",
+    "sources": [
+      "short_term_investments"
+    ],
+    "statement_name": "合并资产负债表"
+  },
+  "receivables": {
+    "zh": "应收账款净额",
+    "en": "Accounts receivable, net",
+    "unit": "usd_millions",
+    "category": "balance",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别应收账款净额的财年变化和合并财务结构。",
+    "limitations": "使用流动应收账款净额。FY2016 辅助期初值按会计政策附注披露的追溯调整口径，调整依据见年度来源记录。",
+    "sources": [
+      "receivables"
+    ],
+    "statement_name": "合并资产负债表"
+  },
+  "inventory": {
+    "zh": "存货",
+    "en": "Inventories",
+    "unit": "usd_millions",
+    "category": "balance",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别存货的财年变化和合并财务结构。",
+    "limitations": "财年披露和可比性说明见原始数据来源。",
+    "sources": [
+      "inventory"
+    ],
+    "statement_name": "合并资产负债表"
+  },
+  "property_plant_equipment": {
+    "zh": "物业、厂房及设备净额",
+    "en": "Property and equipment, net",
+    "unit": "usd_millions",
+    "category": "balance",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别物业、厂房及设备净额的财年变化和合并财务结构。",
+    "limitations": "财年披露和可比性说明见原始数据来源。",
+    "sources": [
+      "property_plant_equipment"
+    ],
+    "statement_name": "合并资产负债表"
+  },
+  "goodwill": {
+    "zh": "商誉",
+    "en": "Goodwill",
+    "unit": "usd_millions",
+    "category": "balance",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别商誉的财年变化和合并财务结构。",
+    "limitations": "财年披露和可比性说明见原始数据来源。",
+    "sources": [
+      "goodwill"
+    ],
+    "statement_name": "合并资产负债表"
+  },
+  "intangible_assets": {
+    "zh": "无形资产净额",
+    "en": "Intangible assets, net",
+    "unit": "usd_millions",
+    "category": "balance",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别无形资产净额的财年变化和合并财务结构。",
+    "limitations": "财年披露和可比性说明见原始数据来源。",
+    "sources": [
+      "intangible_assets"
+    ],
+    "statement_name": "合并资产负债表"
+  },
+  "accounts_payable": {
+    "zh": "应付账款",
+    "en": "Accounts payable",
+    "unit": "usd_millions",
+    "category": "balance",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别应付账款的财年变化和合并财务结构。",
+    "limitations": "财年披露和可比性说明见原始数据来源。",
+    "sources": [
+      "accounts_payable"
+    ],
+    "statement_name": "合并资产负债表"
+  },
+  "liabilities": {
+    "zh": "总负债",
+    "en": "Total liabilities",
+    "unit": "usd_millions",
+    "category": "balance",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别总负债的财年变化和合并财务结构。",
+    "limitations": "财年披露和可比性说明见原始数据来源。",
+    "sources": [
+      "liabilities"
+    ],
+    "statement_name": "合并资产负债表"
+  },
+  "current_liabilities": {
+    "zh": "流动负债",
+    "en": "Current liabilities",
+    "unit": "usd_millions",
+    "category": "balance",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别流动负债的财年变化和合并财务结构。",
+    "limitations": "财年披露和可比性说明见原始数据来源。",
+    "sources": [
+      "current_liabilities"
+    ],
+    "statement_name": "合并资产负债表"
+  },
+  "short_term_debt": {
+    "zh": "短期债务",
+    "en": "Short-term debt",
+    "unit": "usd_millions",
+    "category": "balance",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别短期债务的财年变化和合并财务结构。",
+    "limitations": "与一年内到期的长期债务分列。部分年报可按披露精度由流动负债明细与小计勾稽验证为零，详见年度来源记录。",
+    "sources": [
+      "short_term_debt"
+    ],
+    "statement_name": "合并资产负债表"
+  },
+  "current_long_term_debt": {
+    "zh": "一年内到期长期债务",
+    "en": "Current portion of long-term debt",
+    "unit": "usd_millions",
+    "category": "balance",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别一年内到期长期债务的财年变化和合并财务结构。",
+    "limitations": "财年披露和可比性说明见原始数据来源。",
+    "sources": [
+      "current_long_term_debt"
+    ],
+    "statement_name": "合并资产负债表"
+  },
+  "long_term_debt": {
+    "zh": "长期债务",
+    "en": "Long-term debt",
+    "unit": "usd_millions",
+    "category": "balance",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别长期债务的财年变化和合并财务结构。",
+    "limitations": "财年披露和可比性说明见原始数据来源。",
+    "sources": [
+      "long_term_debt"
+    ],
+    "statement_name": "合并资产负债表"
+  },
+  "finance_lease_liability": {
+    "zh": "融资租赁负债",
+    "en": "Finance lease liabilities",
+    "unit": "usd_millions",
+    "category": "balance",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别融资租赁负债的财年变化和合并财务结构。",
+    "limitations": "财年披露和可比性说明见原始数据来源。",
+    "sources": [
+      "finance_lease_liability"
+    ],
+    "statement_name": "合并资产负债表"
+  },
+  "equity": {
+    "zh": "股东权益",
+    "en": "Stockholders’ equity",
+    "unit": "usd_millions",
+    "category": "balance",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别股东权益的财年变化和合并财务结构。",
+    "limitations": "财年披露和可比性说明见原始数据来源。",
+    "sources": [
+      "equity"
+    ],
+    "statement_name": "合并资产负债表"
+  },
+  "operating_cash_flow": {
+    "zh": "经营活动现金流",
+    "en": "Operating cash flow",
+    "unit": "usd_millions",
+    "category": "cash",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别经营活动现金流的财年变化和合并财务结构。",
+    "limitations": "财年披露和可比性说明见原始数据来源。",
+    "sources": [
+      "operating_cash_flow"
+    ],
+    "statement_name": "合并现金流量表"
+  },
+  "investing_cash_flow": {
+    "zh": "投资活动现金流",
+    "en": "Investing cash flow",
+    "unit": "usd_millions",
+    "category": "cash",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别投资活动现金流的财年变化和合并财务结构。",
+    "limitations": "财年披露和可比性说明见原始数据来源。",
+    "sources": [
+      "investing_cash_flow"
+    ],
+    "statement_name": "合并现金流量表"
+  },
+  "financing_cash_flow": {
+    "zh": "筹资活动现金流",
+    "en": "Financing cash flow",
+    "unit": "usd_millions",
+    "category": "cash",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别筹资活动现金流的财年变化和合并财务结构。",
+    "limitations": "财年披露和可比性说明见原始数据来源。",
+    "sources": [
+      "financing_cash_flow"
+    ],
+    "statement_name": "合并现金流量表"
+  },
+  "capital_expenditure": {
+    "zh": "资本性支出",
+    "en": "Cash additions to property and equipment",
+    "unit": "usd_millions",
+    "category": "cash",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别资本性支出的财年变化和合并财务结构。",
+    "limitations": "取现金流量表购买不动产及设备的现金流出并转换为正额。非现金融资租赁资本投入未计入。",
+    "sources": [
+      "capital_expenditure"
+    ],
+    "statement_name": "合并现金流量表"
+  },
+  "depreciation_and_amortization": {
+    "zh": "折旧与摊销等",
+    "en": "Depreciation, amortization, and other",
+    "unit": "usd_millions",
+    "category": "cash",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别折旧与摊销等的财年变化和合并财务结构。",
+    "limitations": "包含现金流量表在同一行列报的其他调整，分析时需按披露口径解释。",
+    "sources": [
+      "depreciation_and_amortization"
+    ],
+    "statement_name": "合并现金流量表"
+  },
+  "fx_effect": {
+    "zh": "汇率变动影响",
+    "en": "Effect of exchange rate changes",
+    "unit": "usd_millions",
+    "category": "cash",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别汇率变动影响的财年变化和合并财务结构。",
+    "limitations": "财年披露和可比性说明见原始数据来源。",
+    "sources": [
+      "fx_effect"
+    ],
+    "statement_name": "合并现金流量表"
+  },
+  "net_cash_change": {
+    "zh": "现金净变动",
+    "en": "Net change in cash and cash equivalents",
+    "unit": "usd_millions",
+    "category": "cash",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别现金净变动的财年变化和合并财务结构。",
+    "limitations": "财年披露和可比性说明见原始数据来源。",
+    "sources": [
+      "net_cash_change"
+    ],
+    "statement_name": "合并现金流量表"
+  },
+  "cash_beginning": {
+    "zh": "期初现金及现金等价物",
+    "en": "Cash and cash equivalents, beginning",
+    "unit": "usd_millions",
+    "category": "cash",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别期初现金及现金等价物的财年变化和合并财务结构。",
+    "limitations": "财年披露和可比性说明见原始数据来源。",
+    "sources": [
+      "cash_beginning"
+    ],
+    "statement_name": "合并现金流量表"
+  },
+  "cash_ending": {
+    "zh": "期末现金及现金等价物",
+    "en": "Cash and cash equivalents, ending",
+    "unit": "usd_millions",
+    "category": "cash",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别期末现金及现金等价物的财年变化和合并财务结构。",
+    "limitations": "财年披露和可比性说明见原始数据来源。",
+    "sources": [
+      "cash_ending"
+    ],
+    "statement_name": "合并现金流量表"
+  },
+  "cash_acquisitions": {
+    "zh": "收购等投资现金支出",
+    "en": "Acquisitions and other investments",
+    "unit": "usd_millions",
+    "category": "cash",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别收购等投资现金支出的财年变化和合并财务结构。",
+    "limitations": "使用现金流量表中的合并行，可能包含无形和其他资产购买，以及当期披露的处置款净额。",
+    "sources": [
+      "cash_acquisitions"
+    ],
+    "statement_name": "合并现金流量表"
+  },
+  "cash_dividends": {
+    "zh": "支付现金股利",
+    "en": "Cash dividends paid",
+    "unit": "usd_millions",
+    "category": "cash",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别支付现金股利的财年变化和合并财务结构。",
+    "limitations": "财年披露和可比性说明见原始数据来源。",
+    "sources": [
+      "cash_dividends"
+    ],
+    "statement_name": "合并现金流量表"
+  },
+  "stock_repurchases": {
+    "zh": "股份回购现金支出",
+    "en": "Cash paid for stock repurchases",
+    "unit": "usd_millions",
+    "category": "cash",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别股份回购现金支出的财年变化和合并财务结构。",
+    "limitations": "财年披露和可比性说明见原始数据来源。",
+    "sources": [
+      "stock_repurchases"
+    ],
+    "statement_name": "合并现金流量表"
+  },
+  "stock_based_compensation": {
+    "zh": "股权激励费用",
+    "en": "Stock-based compensation expense",
+    "unit": "usd_millions",
+    "category": "cash",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别股权激励费用的财年变化和合并财务结构。",
+    "limitations": "财年披露和可比性说明见原始数据来源。",
+    "sources": [
+      "stock_based_compensation"
+    ],
+    "statement_name": "合并现金流量表"
+  },
+  "segment_productivity_revenue": {
+    "zh": "生产力与商务流程收入",
+    "en": "Productivity and Business Processes revenue",
+    "unit": "usd_millions",
+    "category": "segments",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别生产力与商务流程收入的财年变化和合并财务结构。",
+    "limitations": "对应 FY2026 年报分部附注提供的同口径比较数据。",
+    "sources": [
+      "segment_productivity_revenue"
+    ],
+    "statement_name": "分部附注"
+  },
+  "segment_intelligent_cloud_revenue": {
+    "zh": "智能云收入",
+    "en": "Intelligent Cloud revenue",
+    "unit": "usd_millions",
+    "category": "segments",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别智能云收入的财年变化和合并财务结构。",
+    "limitations": "对应 FY2026 年报分部附注提供的同口径比较数据。",
+    "sources": [
+      "segment_intelligent_cloud_revenue"
+    ],
+    "statement_name": "分部附注"
+  },
+  "segment_personal_computing_revenue": {
+    "zh": "更多个人计算收入",
+    "en": "More Personal Computing revenue",
+    "unit": "usd_millions",
+    "category": "segments",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别更多个人计算收入的财年变化和合并财务结构。",
+    "limitations": "对应 FY2026 年报分部附注提供的同口径比较数据。",
+    "sources": [
+      "segment_personal_computing_revenue"
+    ],
+    "statement_name": "分部附注"
+  },
+  "segment_productivity_operating_income": {
+    "zh": "生产力与商务流程营业利润",
+    "en": "Productivity and Business Processes operating income",
+    "unit": "usd_millions",
+    "category": "segments",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别生产力与商务流程营业利润的财年变化和合并财务结构。",
+    "limitations": "对应 FY2026 年报分部附注提供的同口径比较数据。",
+    "sources": [
+      "segment_productivity_operating_income"
+    ],
+    "statement_name": "分部附注"
+  },
+  "segment_intelligent_cloud_operating_income": {
+    "zh": "智能云营业利润",
+    "en": "Intelligent Cloud operating income",
+    "unit": "usd_millions",
+    "category": "segments",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别智能云营业利润的财年变化和合并财务结构。",
+    "limitations": "对应 FY2026 年报分部附注提供的同口径比较数据。",
+    "sources": [
+      "segment_intelligent_cloud_operating_income"
+    ],
+    "statement_name": "分部附注"
+  },
+  "segment_personal_computing_operating_income": {
+    "zh": "更多个人计算营业利润",
+    "en": "More Personal Computing operating income",
+    "unit": "usd_millions",
+    "category": "segments",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别更多个人计算营业利润的财年变化和合并财务结构。",
+    "limitations": "对应 FY2026 年报分部附注提供的同口径比较数据。",
+    "sources": [
+      "segment_personal_computing_operating_income"
+    ],
+    "statement_name": "分部附注"
+  },
+  "geography_us_revenue": {
+    "zh": "美国地区收入",
+    "en": "United States revenue",
+    "unit": "usd_millions",
+    "category": "segments",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别美国地区收入的财年变化和合并财务结构。",
+    "limitations": "按客户所在地归属。对应 FY2026 年报提供的同口径比较数据。",
+    "sources": [
+      "geography_us_revenue"
+    ],
+    "statement_name": "分部附注"
+  },
+  "geography_other_revenue": {
+    "zh": "其他国家和地区收入",
+    "en": "Other countries revenue",
+    "unit": "usd_millions",
+    "category": "segments",
+    "formula": "标准化金额（美元）÷ 1,000,000",
+    "description": "用于识别其他国家和地区收入的财年变化和合并财务结构。",
+    "limitations": "按客户所在地归属。对应 FY2026 年报提供的同口径比较数据。",
+    "sources": [
+      "geography_other_revenue"
+    ],
+    "statement_name": "分部附注"
+  },
+  "capex": {
+    "zh": "资本性支出",
+    "en": "Capital expenditure",
+    "unit": "usd_millions",
+    "category": "cash",
+    "formula": "购建不动产及设备的现金支出（正值）",
+    "description": "衡量不动产及设备的现金再投资规模。",
+    "limitations": "不含通过融资租赁形成的非现金资本投入。",
+    "sources": [
+      "capital_expenditure"
+    ]
+  },
+  "free_cash_flow": {
+    "zh": "自由现金流",
+    "en": "Free cash flow",
+    "unit": "usd_millions",
+    "category": "cash",
+    "formula": "经营活动现金流 − 资本性支出",
+    "description": "估算经营回款满足现金资本投入后的余量。",
+    "limitations": "项目定义为经营活动现金流减现金购建不动产及设备支出，未扣收购支出及融资租赁本金。",
+    "sources": [
+      "operating_cash_flow",
+      "capital_expenditure"
+    ]
+  },
+  "gross_margin": {
+    "zh": "毛利率",
+    "en": "Gross margin",
+    "unit": "percent",
+    "category": "profit",
+    "formula": "毛利润 ÷ 营业收入",
+    "description": "观察产品与服务收入扣除直接成本后的留存比例。",
+    "limitations": "以本财年营业收入为分母。跨公司比较时应审阅收入和费用确认口径。",
+    "sources": [
+      "gross_profit",
+      "revenue"
+    ]
+  },
+  "operating_margin": {
+    "zh": "营业利润率",
+    "en": "Operating margin",
+    "unit": "percent",
+    "category": "profit",
+    "formula": "营业利润 ÷ 营业收入",
+    "description": "观察收入扣除经营费用后的盈利水平。",
+    "limitations": "以本财年营业收入为分母。跨公司比较时应审阅收入和费用确认口径。",
+    "sources": [
+      "operating_income",
+      "revenue"
+    ]
+  },
+  "net_margin": {
+    "zh": "净利率",
+    "en": "Net margin",
+    "unit": "percent",
+    "category": "profit",
+    "formula": "净利润 ÷ 营业收入",
+    "description": "观察每单位收入最终形成的会计利润。",
+    "limitations": "同时受非经营收益、所得税等影响。",
+    "sources": [
+      "net_income",
+      "revenue"
+    ]
+  },
+  "roa": {
+    "zh": "总资产收益率",
+    "en": "Return on assets",
+    "unit": "percent",
+    "category": "profit",
+    "formula": "净利润 ÷ 平均总资产",
+    "description": "衡量资产形成税后利润的效率。",
+    "limitations": "采用本财年期末与相邻上一财年期末余额的算术平均。缺失期初余额时显示 N/A。",
+    "sources": [
+      "net_income",
+      "assets"
+    ]
+  },
+  "roe": {
+    "zh": "净资产收益率",
+    "en": "Return on equity",
+    "unit": "percent",
+    "category": "profit",
+    "formula": "净利润 ÷ 平均股东权益",
+    "description": "衡量股东账面资本获得的税后回报。",
+    "limitations": "采用本财年期末与相邻上一财年期末余额的算术平均。缺失期初余额时显示 N/A。",
+    "sources": [
+      "net_income",
+      "equity"
+    ]
+  },
+  "current_ratio": {
+    "zh": "流动比率",
+    "en": "Current ratio",
+    "unit": "multiple",
+    "category": "solvency",
+    "formula": "流动资产 ÷ 流动负债",
+    "description": "衡量流动资产的期末短债覆盖水平。",
+    "limitations": "为期末截面指标，未反映子项目具体到期时间。",
+    "sources": [
+      "current_assets",
+      "current_liabilities"
+    ]
+  },
+  "quick_ratio": {
+    "zh": "速动比率",
+    "en": "Quick ratio",
+    "unit": "multiple",
+    "category": "solvency",
+    "formula": "（现金及现金等价物 + 短期投资 + 应收账款净额）÷ 流动负债",
+    "description": "衡量流动性较高的资产对流动负债的覆盖水平。",
+    "limitations": "分子只纳入列示的三项，未将存货和其他流动资产列入。",
+    "sources": [
+      "cash_and_equivalents",
+      "short_term_investments",
+      "receivables",
+      "current_liabilities"
+    ]
+  },
+  "debt_ratio": {
+    "zh": "资产负债率",
+    "en": "Liabilities-to-assets ratio",
+    "unit": "percent",
+    "category": "solvency",
+    "formula": "总负债 ÷ 总资产",
+    "description": "衡量资产由负债提供资金的比例。",
+    "limitations": "分子包括非计息负债和其他负债。",
+    "sources": [
+      "liabilities",
+      "assets"
+    ]
+  },
+  "interest_bearing_debt": {
+    "zh": "有息债务（报表口径）",
+    "en": "Interest-bearing debt",
+    "unit": "usd_millions",
+    "category": "solvency",
+    "formula": "短期债务 + 一年内到期长期债务 + 长期债务",
+    "description": "跟踪报表上披露的借款与债务存量。",
+    "limitations": "按报表列示债务本金口径汇总。未计入作为独立科目列报的租赁负债。",
+    "sources": [
+      "short_term_debt",
+      "current_long_term_debt",
+      "long_term_debt"
+    ]
+  },
+  "interest_coverage": {
+    "zh": "利息保障倍数",
+    "en": "Interest coverage",
+    "unit": "multiple",
+    "category": "solvency",
+    "formula": "营业利润 ÷ 利息费用",
+    "description": "估计主营经营盈利对损益中披露的利息费用覆盖程度。",
+    "limitations": "本项目采用营业利润作分子。利息费用取附注发生额，含同一行列示的融资租赁利息。倍数未反映本金到期。",
+    "sources": [
+      "operating_income",
+      "interest_expense"
+    ]
+  },
+  "debt_to_equity": {
+    "zh": "有息债务权益比",
+    "en": "Interest-bearing debt to equity",
+    "unit": "multiple",
+    "category": "solvency",
+    "formula": "有息债务 ÷ 股东权益",
+    "description": "观察债务筹资相对于账面权益的规模。",
+    "limitations": "按报表列示债务本金口径汇总。未计入作为独立科目列报的租赁负债。",
+    "sources": [
+      "interest_bearing_debt",
+      "equity"
+    ]
+  },
+  "asset_turnover": {
+    "zh": "总资产周转率",
+    "en": "Total asset turnover",
+    "unit": "multiple",
+    "category": "efficiency",
+    "formula": "营业收入 ÷ 平均总资产",
+    "description": "衡量平均资产创造收入的效率。",
+    "limitations": "采用本财年期末与相邻上一财年期末余额的算术平均。缺失期初余额时显示 N/A。",
+    "sources": [
+      "revenue",
+      "assets"
+    ]
+  },
+  "inventory_turnover": {
+    "zh": "存货周转率",
+    "en": "Inventory turnover",
+    "unit": "multiple",
+    "category": "efficiency",
+    "formula": "营业成本 ÷ 平均存货",
+    "description": "估算报告期内存货的周转频率。",
+    "limitations": "采用本财年期末与相邻上一财年期末余额的算术平均。缺失期初余额时显示 N/A。 云服务等非存货成本也会纳入合并营业成本。",
+    "sources": [
+      "cost_of_revenue",
+      "inventory"
+    ]
+  },
+  "receivable_turnover": {
+    "zh": "应收账款周转率",
+    "en": "Accounts receivable turnover",
+    "unit": "multiple",
+    "category": "efficiency",
+    "formula": "营业收入 ÷ 平均应收账款净额",
+    "description": "估算收入转化为回款的速度。",
+    "limitations": "采用本财年期末与相邻上一财年期末余额的算术平均。缺失期初余额时显示 N/A。 总收入用作赊销收入的替代。",
+    "sources": [
+      "revenue",
+      "receivables"
+    ]
+  },
+  "days_inventory": {
+    "zh": "存货周转天数",
+    "en": "Days inventory outstanding",
+    "unit": "days",
+    "category": "efficiency",
+    "formula": "365 ÷ 存货周转率",
+    "description": "估算存货资金占用持续时间。",
+    "limitations": "采用 365 天的固定财年惯例。该指标由年度合并报表估算。 合并成本包含服务业务。",
+    "sources": [
+      "inventory_turnover"
+    ]
+  },
+  "days_receivable": {
+    "zh": "应收账款周转天数",
+    "en": "Days sales outstanding",
+    "unit": "days",
+    "category": "efficiency",
+    "formula": "365 ÷ 应收账款周转率",
+    "description": "估算销售收入形成应收后至收款的平均时间。",
+    "limitations": "采用 365 天的固定财年惯例。该指标由年度合并报表估算。 总收入用作赊销收入的替代。",
+    "sources": [
+      "receivable_turnover"
+    ]
+  },
+  "days_payable": {
+    "zh": "应付账款周转天数",
+    "en": "Days payable outstanding",
+    "unit": "days",
+    "category": "efficiency",
+    "formula": "365 × 平均应付账款 ÷ 营业成本",
+    "description": "估算应付账款融资持续时间。",
+    "limitations": "采用 365 天的固定财年惯例。该指标由年度合并报表估算。 合并营业成本用作采购额替代。",
+    "sources": [
+      "accounts_payable",
+      "cost_of_revenue"
+    ]
+  },
+  "cash_conversion_cycle": {
+    "zh": "现金转换周期",
+    "en": "Cash conversion cycle",
+    "unit": "days",
+    "category": "efficiency",
+    "formula": "存货周转天数 + 应收账款周转天数 − 应付账款周转天数",
+    "description": "估算从营运资金投入到回收的时间。",
+    "limitations": "各组成天数均为合并年度代理值。云服务的预收、递延收入和设备投资可能弱化其解释力。",
+    "sources": [
+      "days_inventory",
+      "days_receivable",
+      "days_payable"
+    ]
+  },
+  "revenue_growth": {
+    "zh": "营业收入同比",
+    "en": "Revenue growth, year-over-year",
+    "unit": "percent",
+    "category": "growth",
+    "formula": "本财年营业收入 ÷ 上财年营业收入 − 1",
+    "description": "衡量公司业务规模年度增长。",
+    "limitations": "上一财年基数必须为正数，且财年必须相邻。否则显示 N/A。",
+    "sources": [
+      "revenue"
+    ]
+  },
+  "net_income_growth": {
+    "zh": "净利润同比",
+    "en": "Net income growth, year-over-year",
+    "unit": "percent",
+    "category": "growth",
+    "formula": "本财年净利润 ÷ 上财年净利润 − 1",
+    "description": "观察本财年归属利润变动幅度。",
+    "limitations": "上一财年基数必须为正数，且财年必须相邻。否则显示 N/A。",
+    "sources": [
+      "net_income"
+    ]
+  },
+  "assets_growth": {
+    "zh": "总资产同比",
+    "en": "Total assets growth, year-over-year",
+    "unit": "percent",
+    "category": "growth",
+    "formula": "本财年总资产 ÷ 上财年总资产 − 1",
+    "description": "观察资产投入与并购对资产规模的变化。",
+    "limitations": "上一财年基数必须为正数，且财年必须相邻。否则显示 N/A。",
+    "sources": [
+      "assets"
+    ]
+  },
+  "revenue_cagr": {
+    "zh": "营业收入五年复合增速",
+    "en": "Five-year revenue CAGR",
+    "unit": "percent",
+    "category": "growth",
+    "formula": "（本财年营业收入 ÷ 五个财年前营业收入）^(1/5) − 1",
+    "description": "观察平滑后的中期收入增长水平。",
+    "limitations": "要求跨度为五个完整财年且两个端点均为正数。",
+    "sources": [
+      "revenue"
+    ]
+  },
+  "segment_productivity_growth": {
+    "zh": "生产力与商务流程收入同比",
+    "en": "Productivity and Business Processes revenue growth",
+    "unit": "percent",
+    "category": "growth",
+    "formula": "本财年分部收入 ÷ 上财年分部收入 − 1",
+    "description": "观察该分部对公司增长的贡献。",
+    "limitations": "仅比较同一分部呈报口径下的相邻财年。合并口径调整处显示 N/A。",
+    "sources": [
+      "segment_productivity_revenue"
+    ]
+  },
+  "segment_cloud_growth": {
+    "zh": "智能云收入同比",
+    "en": "Intelligent Cloud revenue growth",
+    "unit": "percent",
+    "category": "growth",
+    "formula": "本财年分部收入 ÷ 上财年分部收入 − 1",
+    "description": "观察合并智能云分部增长。",
+    "limitations": "仅比较同一分部呈报口径下的相邻财年。合并口径调整处显示 N/A。",
+    "sources": [
+      "segment_intelligent_cloud_revenue"
+    ]
+  },
+  "segment_personal_growth": {
+    "zh": "更多个人计算收入同比",
+    "en": "More Personal Computing revenue growth",
+    "unit": "percent",
+    "category": "growth",
+    "formula": "本财年分部收入 ÷ 上财年分部收入 − 1",
+    "description": "观察设备、游戏、搜索和相关业务组成分部的增长。",
+    "limitations": "仅比较同一分部呈报口径下的相邻财年。合并口径调整处显示 N/A。",
+    "sources": [
+      "segment_personal_computing_revenue"
+    ]
+  },
+  "operating_cash_to_net_income": {
+    "zh": "经营现金流／净利润",
+    "en": "Operating cash flow to net income",
+    "unit": "multiple",
+    "category": "cash",
+    "formula": "经营活动现金流 ÷ 净利润",
+    "description": "观察税后会计利润得到经营现金流支持的程度。",
+    "limitations": "净利润小于或等于零时显示 N/A。营运资本和非现金费用会影响两者差异。",
+    "sources": [
+      "operating_cash_flow",
+      "net_income"
+    ]
+  },
+  "operating_cash_margin": {
+    "zh": "经营现金流率",
+    "en": "Operating cash flow margin",
+    "unit": "percent",
+    "category": "cash",
+    "formula": "经营活动现金流 ÷ 营业收入",
+    "description": "衡量每单位收入转化为经营净现金流的程度。",
+    "limitations": "以本财年营业收入为分母。跨公司比较时应审阅收入和费用确认口径。",
+    "sources": [
+      "operating_cash_flow",
+      "revenue"
+    ]
+  },
+  "free_cash_flow_margin": {
+    "zh": "自由现金流率",
+    "en": "Free cash flow margin",
+    "unit": "percent",
+    "category": "cash",
+    "formula": "自由现金流 ÷ 营业收入",
+    "description": "观察扣除现金资本支出之后的收入变现程度。",
+    "limitations": "受项目的现金资本支出口径和支出节奏影响。",
+    "sources": [
+      "free_cash_flow",
+      "revenue"
+    ]
+  },
+  "equity_multiplier": {
+    "zh": "权益乘数",
+    "en": "Equity multiplier",
+    "unit": "multiple",
+    "category": "dupont",
+    "formula": "平均总资产 ÷ 平均股东权益",
+    "description": "杜邦模型的杠杆因子，反映平均资产相对平均权益规模。",
+    "limitations": "采用本财年期末与相邻上一财年期末余额的算术平均。缺失期初余额时显示 N/A。",
+    "sources": [
+      "assets",
+      "equity"
+    ]
+  },
+  "dupont_roe": {
+    "zh": "杜邦分解 ROE",
+    "en": "Three-factor DuPont ROE",
+    "unit": "percent",
+    "category": "dupont",
+    "formula": "净利率 × 总资产周转率 × 权益乘数",
+    "description": "同时观察盈利能力、资产效率和杠杆如何共同形成 ROE。",
+    "limitations": "三项因子使用同一财年、相同平均余额与合并口径。",
+    "sources": [
+      "net_margin",
+      "asset_turnover",
+      "equity_multiplier"
+    ]
+  },
+  "cost_ratio": {
+    "zh": "营业成本率",
+    "en": "Cost-of-revenue ratio",
+    "unit": "percent",
+    "category": "structure",
+    "formula": "营业成本 ÷ 营业收入",
+    "description": "观察营业成本占收入的比例。",
+    "limitations": "以本财年营业收入为分母。跨公司比较时应审阅收入和费用确认口径。",
+    "sources": [
+      "cost_of_revenue",
+      "revenue"
+    ]
+  },
+  "rd_ratio": {
+    "zh": "研发费用率",
+    "en": "Research and development expense ratio",
+    "unit": "percent",
+    "category": "structure",
+    "formula": "研发费用 ÷ 营业收入",
+    "description": "观察收入中用于当期研发费用的比例。",
+    "limitations": "以本财年营业收入为分母。跨公司比较时应审阅收入和费用确认口径。",
+    "sources": [
+      "research_and_development",
+      "revenue"
+    ]
+  },
+  "sales_ratio": {
+    "zh": "销售与营销费用率",
+    "en": "Sales and marketing expense ratio",
+    "unit": "percent",
+    "category": "structure",
+    "formula": "销售与营销费用 ÷ 营业收入",
+    "description": "观察营销与销售费用的投入强度。",
+    "limitations": "以本财年营业收入为分母。跨公司比较时应审阅收入和费用确认口径。",
+    "sources": [
+      "sales_and_marketing",
+      "revenue"
+    ]
+  },
+  "admin_ratio": {
+    "zh": "一般及行政费用率",
+    "en": "General and administrative expense ratio",
+    "unit": "percent",
+    "category": "structure",
+    "formula": "一般及行政费用 ÷ 营业收入",
+    "description": "观察收入中的一般及行政费用负担。",
+    "limitations": "以本财年营业收入为分母。跨公司比较时应审阅收入和费用确认口径。",
+    "sources": [
+      "general_and_administrative",
+      "revenue"
+    ]
+  },
+  "current_asset_share": {
+    "zh": "流动资产占比",
+    "en": "Current assets share",
+    "unit": "percent",
+    "category": "structure",
+    "formula": "流动资产 ÷ 总资产",
+    "description": "观察公司资产的期限结构。",
+    "limitations": "基于财年期末报表。",
+    "sources": [
+      "current_assets",
+      "assets"
+    ]
+  },
+  "ppe_share": {
+    "zh": "物业、厂房及设备占比",
+    "en": "Property and equipment share",
+    "unit": "percent",
+    "category": "structure",
+    "formula": "物业、厂房及设备净额 ÷ 总资产",
+    "description": "观察长期有形资产相对总资产的规模。",
+    "limitations": "基于折旧后账面金额，包括满足会计确认条件的融资租赁使用权资产。",
+    "sources": [
+      "property_plant_equipment",
+      "assets"
+    ]
+  },
+  "current_liability_share": {
+    "zh": "流动负债占比",
+    "en": "Current liabilities share",
+    "unit": "percent",
+    "category": "structure",
+    "formula": "流动负债 ÷ 总负债",
+    "description": "观察公司负债的期限结构。",
+    "limitations": "基于财年期末报表，含经营性和融资性项目。",
+    "sources": [
+      "current_liabilities",
+      "liabilities"
+    ]
+  },
+  "equity_ratio": {
+    "zh": "权益资产比",
+    "en": "Equity-to-assets ratio",
+    "unit": "percent",
+    "category": "structure",
+    "formula": "股东权益 ÷ 总资产",
+    "description": "观察公司资产由权益提供资金的比例。",
+    "limitations": "基于财年期末报表账面值。",
+    "sources": [
+      "equity",
+      "assets"
+    ]
+  },
+  "investing_cash_margin": {
+    "zh": "投资现金流／收入",
+    "en": "Investing cash flow to revenue",
+    "unit": "percent",
+    "category": "structure",
+    "formula": "投资活动现金流 ÷ 营业收入",
+    "description": "衡量投资净现金流相对于经营规模的强度。",
+    "limitations": "遵循现金流量表有符号净额，期间内购买和处置会互相抵消。",
+    "sources": [
+      "investing_cash_flow",
+      "revenue"
+    ]
+  },
+  "financing_cash_margin": {
+    "zh": "筹资现金流／收入",
+    "en": "Financing cash flow to revenue",
+    "unit": "percent",
+    "category": "structure",
+    "formula": "筹资活动现金流 ÷ 营业收入",
+    "description": "衡量筹资净现金流相对于经营规模的强度。",
+    "limitations": "遵循有符号净额，负数反映包括股东分配或偿还债务在内的净流出。",
+    "sources": [
+      "financing_cash_flow",
+      "revenue"
+    ]
+  }
+}

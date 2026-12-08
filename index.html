@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101c30">
+  <meta name="description" content="基于微软年报的交互式财务报表、财务指标与教学分析。">
+  <title>微软公司 · 上市公司财务分析</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#page-root">跳转至分析内容</a>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar" aria-label="系统导航">
+      <a class="brand" href="#overview">
+        <span class="brand-mark" data-icon="brand"></span>
+        <span><strong>上市公司财务分析</strong><small>FINANCIAL ANALYTICS</small></span>
+      </a>
+      <nav id="main-nav" aria-label="财务分析模块">
+        <div class="nav-group">
+          <div class="nav-label">财务数据</div>
+          <a href="#overview" data-nav="overview"><span data-icon="dashboard"></span><span>财务概览</span></a>
+          <a href="#statements" data-nav="statements"><span data-icon="table"></span><span>三大财务报表</span></a>
+        </div>
+        <div class="nav-group">
+          <div class="nav-label">指标分析</div>
+          <a href="#profit" data-nav="profit"><span data-icon="profit"></span><span>盈利能力</span></a>
+          <a href="#solvency" data-nav="solvency"><span data-icon="shield"></span><span>偿债能力</span></a>
+          <a href="#growth" data-nav="growth"><span data-icon="growth"></span><span>营运与成长</span></a>
+          <a href="#cash" data-nav="cash"><span data-icon="cash"></span><span>现金流分析</span></a>
+          <a href="#dupont" data-nav="dupont"><span data-icon="layers"></span><span>杜邦与结构分析</span></a>
+        </div>
+        <div class="nav-group">
+          <div class="nav-label">结果与依据</div>
+          <a href="#insights" data-nav="insights"><span data-icon="note"></span><span>结论与风险</span></a>
+          <a href="#sources" data-nav="sources"><span data-icon="database"></span><span>数据与方法</span></a>
+        </div>
+      </nav>
+      <div class="sidebar-footer">
+        <span class="sidebar-status"><i></i><span>微软官方财务披露</span></span>
+        <small id="sidebar-years">财务报表及附注</small>
+      </div>
+    </aside>
+
+    <button type="button" class="sidebar-overlay" id="sidebar-overlay" aria-label="关闭导航" hidden></button>
+
+    <div class="workspace">
+      <header class="topbar">
+        <div class="topbar-start">
+          <button type="button" class="icon-button mobile-menu" id="mobile-menu" aria-label="打开导航" aria-controls="sidebar" aria-expanded="false"><span data-icon="menu"></span></button>
+          <span class="breadcrumb-home">财务分析</span>
+          <span class="breadcrumb-divider" data-icon="chevron-right"></span>
+          <span id="breadcrumb-current">财务概览</span>
+        </div>
+        <a href="#sources?section=original-data" class="button source-button"><span data-icon="link"></span><span>数据来源</span></a>
+      </header>
+
+      <main id="page-root" tabindex="-1" aria-busy="true">
+        <div class="system-state"><h1>正在读取财务数据</h1><p>正在加载年度财务报表及计算指标。</p></div>
+      </main>
+    </div>
+  </div>
+  <div id="live-status" class="visually-hidden" role="status"></div>
+  <noscript><p class="noscript">此仪表盘需要启用 JavaScript 才能展示财务数据。</p></noscript>
+  <script src="./public/data/insights.js" defer></script>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

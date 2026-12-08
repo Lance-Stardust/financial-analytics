@@ -1,0 +1,1028 @@
+{
+  "checks": [
+    {
+      "year": 2017,
+      "check": "资产 = 负债 + 权益",
+      "status": "pass",
+      "actual": 250312000000,
+      "expected": 250312000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2017,
+      "check": "毛利润 = 营业收入 − 营业成本",
+      "status": "pass",
+      "actual": 62310000000,
+      "expected": 62310000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2017,
+      "check": "营业利润 = 毛利润 − 已列示经营费用",
+      "status": "pass",
+      "actual": 29025000000,
+      "expected": 29025000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2017,
+      "check": "税前利润 = 营业利润 + 其他损益净额",
+      "status": "pass",
+      "actual": 29901000000,
+      "expected": 29901000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2017,
+      "check": "净利润 = 税前利润 − 所得税",
+      "status": "pass",
+      "actual": 25489000000,
+      "expected": 25489000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2017,
+      "check": "现金净变动 = 经营 + 投资 + 筹资现金流 + 汇率影响",
+      "status": "pass",
+      "actual": 1153000000,
+      "expected": 1153000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2017,
+      "check": "期末现金 = 期初现金 + 现金净变动",
+      "status": "pass",
+      "actual": 7663000000,
+      "expected": 7663000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2017,
+      "check": "现金流量表期末现金 = 资产负债表现金",
+      "status": "pass",
+      "actual": 7663000000,
+      "expected": 7663000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2017,
+      "check": "分部收入合计 = 合并营业收入",
+      "status": "na",
+      "actual": 96571000000,
+      "expected": null,
+      "delta": null,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2017,
+      "check": "三因素杜邦 ROE = 直接计算 ROE",
+      "status": "pass",
+      "actual": 0.29846429470553454,
+      "expected": 0.29846429470553454,
+      "delta": 0.0,
+      "unit": "ratio",
+      "tolerance": 1e-12
+    },
+    {
+      "year": 2018,
+      "check": "资产 = 负债 + 权益",
+      "status": "pass",
+      "actual": 258848000000,
+      "expected": 258848000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2018,
+      "check": "毛利润 = 营业收入 − 营业成本",
+      "status": "pass",
+      "actual": 72007000000,
+      "expected": 72007000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2018,
+      "check": "营业利润 = 毛利润 − 已列示经营费用",
+      "status": "pass",
+      "actual": 35058000000,
+      "expected": 35058000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2018,
+      "check": "税前利润 = 营业利润 + 其他损益净额",
+      "status": "pass",
+      "actual": 36474000000,
+      "expected": 36474000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2018,
+      "check": "净利润 = 税前利润 − 所得税",
+      "status": "pass",
+      "actual": 16571000000,
+      "expected": 16571000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2018,
+      "check": "现金净变动 = 经营 + 投资 + 筹资现金流 + 汇率影响",
+      "status": "pass",
+      "actual": 4283000000,
+      "expected": 4283000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2018,
+      "check": "期末现金 = 期初现金 + 现金净变动",
+      "status": "pass",
+      "actual": 11946000000,
+      "expected": 11946000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2018,
+      "check": "现金流量表期末现金 = 资产负债表现金",
+      "status": "pass",
+      "actual": 11946000000,
+      "expected": 11946000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2018,
+      "check": "分部收入合计 = 合并营业收入",
+      "status": "na",
+      "actual": 110360000000,
+      "expected": null,
+      "delta": null,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2018,
+      "check": "三因素杜邦 ROE = 直接计算 ROE",
+      "status": "pass",
+      "actual": 0.19446221006988246,
+      "expected": 0.19446221006988249,
+      "delta": -2.7755575615628914e-17,
+      "unit": "ratio",
+      "tolerance": 1e-12
+    },
+    {
+      "year": 2019,
+      "check": "资产 = 负债 + 权益",
+      "status": "pass",
+      "actual": 286556000000,
+      "expected": 286556000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2019,
+      "check": "毛利润 = 营业收入 − 营业成本",
+      "status": "pass",
+      "actual": 82933000000,
+      "expected": 82933000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2019,
+      "check": "营业利润 = 毛利润 − 已列示经营费用",
+      "status": "pass",
+      "actual": 42959000000,
+      "expected": 42959000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2019,
+      "check": "税前利润 = 营业利润 + 其他损益净额",
+      "status": "pass",
+      "actual": 43688000000,
+      "expected": 43688000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2019,
+      "check": "净利润 = 税前利润 − 所得税",
+      "status": "pass",
+      "actual": 39240000000,
+      "expected": 39240000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2019,
+      "check": "现金净变动 = 经营 + 投资 + 筹资现金流 + 汇率影响",
+      "status": "pass",
+      "actual": -590000000,
+      "expected": -590000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2019,
+      "check": "期末现金 = 期初现金 + 现金净变动",
+      "status": "pass",
+      "actual": 11356000000,
+      "expected": 11356000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2019,
+      "check": "现金流量表期末现金 = 资产负债表现金",
+      "status": "pass",
+      "actual": 11356000000,
+      "expected": 11356000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2019,
+      "check": "分部收入合计 = 合并营业收入",
+      "status": "na",
+      "actual": 125843000000,
+      "expected": null,
+      "delta": null,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2019,
+      "check": "三因素杜邦 ROE = 直接计算 ROE",
+      "status": "pass",
+      "actual": 0.42410617785655613,
+      "expected": 0.42410617785655613,
+      "delta": 0.0,
+      "unit": "ratio",
+      "tolerance": 1e-12
+    },
+    {
+      "year": 2020,
+      "check": "资产 = 负债 + 权益",
+      "status": "pass",
+      "actual": 301311000000,
+      "expected": 301311000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2020,
+      "check": "毛利润 = 营业收入 − 营业成本",
+      "status": "pass",
+      "actual": 96937000000,
+      "expected": 96937000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2020,
+      "check": "营业利润 = 毛利润 − 已列示经营费用",
+      "status": "pass",
+      "actual": 52959000000,
+      "expected": 52959000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2020,
+      "check": "税前利润 = 营业利润 + 其他损益净额",
+      "status": "pass",
+      "actual": 53036000000,
+      "expected": 53036000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2020,
+      "check": "净利润 = 税前利润 − 所得税",
+      "status": "pass",
+      "actual": 44281000000,
+      "expected": 44281000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2020,
+      "check": "现金净变动 = 经营 + 投资 + 筹资现金流 + 汇率影响",
+      "status": "pass",
+      "actual": 2220000000,
+      "expected": 2220000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2020,
+      "check": "期末现金 = 期初现金 + 现金净变动",
+      "status": "pass",
+      "actual": 13576000000,
+      "expected": 13576000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2020,
+      "check": "现金流量表期末现金 = 资产负债表现金",
+      "status": "pass",
+      "actual": 13576000000,
+      "expected": 13576000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2020,
+      "check": "分部收入合计 = 合并营业收入",
+      "status": "na",
+      "actual": 143015000000,
+      "expected": null,
+      "delta": null,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2020,
+      "check": "三因素杜邦 ROE = 直接计算 ROE",
+      "status": "pass",
+      "actual": 0.40139779000516695,
+      "expected": 0.40139779000516695,
+      "delta": 0.0,
+      "unit": "ratio",
+      "tolerance": 1e-12
+    },
+    {
+      "year": 2021,
+      "check": "资产 = 负债 + 权益",
+      "status": "pass",
+      "actual": 333779000000,
+      "expected": 333779000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2021,
+      "check": "毛利润 = 营业收入 − 营业成本",
+      "status": "pass",
+      "actual": 115856000000,
+      "expected": 115856000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2021,
+      "check": "营业利润 = 毛利润 − 已列示经营费用",
+      "status": "pass",
+      "actual": 69916000000,
+      "expected": 69916000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2021,
+      "check": "税前利润 = 营业利润 + 其他损益净额",
+      "status": "pass",
+      "actual": 71102000000,
+      "expected": 71102000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2021,
+      "check": "净利润 = 税前利润 − 所得税",
+      "status": "pass",
+      "actual": 61271000000,
+      "expected": 61271000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2021,
+      "check": "现金净变动 = 经营 + 投资 + 筹资现金流 + 汇率影响",
+      "status": "pass",
+      "actual": 648000000,
+      "expected": 648000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2021,
+      "check": "期末现金 = 期初现金 + 现金净变动",
+      "status": "pass",
+      "actual": 14224000000,
+      "expected": 14224000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2021,
+      "check": "现金流量表期末现金 = 资产负债表现金",
+      "status": "pass",
+      "actual": 14224000000,
+      "expected": 14224000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2021,
+      "check": "分部收入合计 = 合并营业收入",
+      "status": "na",
+      "actual": 168088000000,
+      "expected": null,
+      "delta": null,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2021,
+      "check": "三因素杜邦 ROE = 直接计算 ROE",
+      "status": "pass",
+      "actual": 0.4707866549874756,
+      "expected": 0.47078665498747563,
+      "delta": -5.551115123125783e-17,
+      "unit": "ratio",
+      "tolerance": 1e-12
+    },
+    {
+      "year": 2022,
+      "check": "资产 = 负债 + 权益",
+      "status": "pass",
+      "actual": 364840000000,
+      "expected": 364840000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2022,
+      "check": "毛利润 = 营业收入 − 营业成本",
+      "status": "pass",
+      "actual": 135620000000,
+      "expected": 135620000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2022,
+      "check": "营业利润 = 毛利润 − 已列示经营费用",
+      "status": "pass",
+      "actual": 83383000000,
+      "expected": 83383000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2022,
+      "check": "税前利润 = 营业利润 + 其他损益净额",
+      "status": "pass",
+      "actual": 83716000000,
+      "expected": 83716000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2022,
+      "check": "净利润 = 税前利润 − 所得税",
+      "status": "pass",
+      "actual": 72738000000,
+      "expected": 72738000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2022,
+      "check": "现金净变动 = 经营 + 投资 + 筹资现金流 + 汇率影响",
+      "status": "pass",
+      "actual": -293000000,
+      "expected": -293000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2022,
+      "check": "期末现金 = 期初现金 + 现金净变动",
+      "status": "pass",
+      "actual": 13931000000,
+      "expected": 13931000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2022,
+      "check": "现金流量表期末现金 = 资产负债表现金",
+      "status": "pass",
+      "actual": 13931000000,
+      "expected": 13931000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2022,
+      "check": "分部收入合计 = 合并营业收入",
+      "status": "na",
+      "actual": 198270000000,
+      "expected": null,
+      "delta": null,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2022,
+      "check": "三因素杜邦 ROE = 直接计算 ROE",
+      "status": "pass",
+      "actual": 0.47151330502706384,
+      "expected": 0.47151330502706384,
+      "delta": 0.0,
+      "unit": "ratio",
+      "tolerance": 1e-12
+    },
+    {
+      "year": 2023,
+      "check": "资产 = 负债 + 权益",
+      "status": "pass",
+      "actual": 411976000000,
+      "expected": 411976000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2023,
+      "check": "毛利润 = 营业收入 − 营业成本",
+      "status": "pass",
+      "actual": 146052000000,
+      "expected": 146052000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2023,
+      "check": "营业利润 = 毛利润 − 已列示经营费用",
+      "status": "pass",
+      "actual": 88523000000,
+      "expected": 88523000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2023,
+      "check": "税前利润 = 营业利润 + 其他损益净额",
+      "status": "pass",
+      "actual": 89311000000,
+      "expected": 89311000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2023,
+      "check": "净利润 = 税前利润 − 所得税",
+      "status": "pass",
+      "actual": 72361000000,
+      "expected": 72361000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2023,
+      "check": "现金净变动 = 经营 + 投资 + 筹资现金流 + 汇率影响",
+      "status": "pass",
+      "actual": 20773000000,
+      "expected": 20773000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2023,
+      "check": "期末现金 = 期初现金 + 现金净变动",
+      "status": "pass",
+      "actual": 34704000000,
+      "expected": 34704000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2023,
+      "check": "现金流量表期末现金 = 资产负债表现金",
+      "status": "pass",
+      "actual": 34704000000,
+      "expected": 34704000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2023,
+      "check": "分部收入合计 = 合并营业收入",
+      "status": "na",
+      "actual": 211915000000,
+      "expected": null,
+      "delta": null,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2023,
+      "check": "三因素杜邦 ROE = 直接计算 ROE",
+      "status": "pass",
+      "actual": 0.38823923919895914,
+      "expected": 0.38823923919895914,
+      "delta": 0.0,
+      "unit": "ratio",
+      "tolerance": 1e-12
+    },
+    {
+      "year": 2024,
+      "check": "资产 = 负债 + 权益",
+      "status": "pass",
+      "actual": 512163000000,
+      "expected": 512163000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2024,
+      "check": "毛利润 = 营业收入 − 营业成本",
+      "status": "pass",
+      "actual": 171008000000,
+      "expected": 171008000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2024,
+      "check": "营业利润 = 毛利润 − 已列示经营费用",
+      "status": "pass",
+      "actual": 109433000000,
+      "expected": 109433000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2024,
+      "check": "税前利润 = 营业利润 + 其他损益净额",
+      "status": "pass",
+      "actual": 107787000000,
+      "expected": 107787000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2024,
+      "check": "净利润 = 税前利润 − 所得税",
+      "status": "pass",
+      "actual": 88136000000,
+      "expected": 88136000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2024,
+      "check": "现金净变动 = 经营 + 投资 + 筹资现金流 + 汇率影响",
+      "status": "pass",
+      "actual": -16389000000,
+      "expected": -16389000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2024,
+      "check": "期末现金 = 期初现金 + 现金净变动",
+      "status": "pass",
+      "actual": 18315000000,
+      "expected": 18315000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2024,
+      "check": "现金流量表期末现金 = 资产负债表现金",
+      "status": "pass",
+      "actual": 18315000000,
+      "expected": 18315000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2024,
+      "check": "分部收入合计 = 合并营业收入",
+      "status": "pass",
+      "actual": 245122000000,
+      "expected": 245122000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2024,
+      "check": "三因素杜邦 ROE = 直接计算 ROE",
+      "status": "pass",
+      "actual": 0.37133347377290915,
+      "expected": 0.3713334737729092,
+      "delta": -5.551115123125783e-17,
+      "unit": "ratio",
+      "tolerance": 1e-12
+    },
+    {
+      "year": 2025,
+      "check": "资产 = 负债 + 权益",
+      "status": "pass",
+      "actual": 619003000000,
+      "expected": 619003000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2025,
+      "check": "毛利润 = 营业收入 − 营业成本",
+      "status": "pass",
+      "actual": 193893000000,
+      "expected": 193893000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2025,
+      "check": "营业利润 = 毛利润 − 已列示经营费用",
+      "status": "pass",
+      "actual": 128528000000,
+      "expected": 128528000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2025,
+      "check": "税前利润 = 营业利润 + 其他损益净额",
+      "status": "pass",
+      "actual": 123627000000,
+      "expected": 123627000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2025,
+      "check": "净利润 = 税前利润 − 所得税",
+      "status": "pass",
+      "actual": 101832000000,
+      "expected": 101832000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2025,
+      "check": "现金净变动 = 经营 + 投资 + 筹资现金流 + 汇率影响",
+      "status": "pass",
+      "actual": 11927000000,
+      "expected": 11927000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2025,
+      "check": "期末现金 = 期初现金 + 现金净变动",
+      "status": "pass",
+      "actual": 30242000000,
+      "expected": 30242000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2025,
+      "check": "现金流量表期末现金 = 资产负债表现金",
+      "status": "pass",
+      "actual": 30242000000,
+      "expected": 30242000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2025,
+      "check": "分部收入合计 = 合并营业收入",
+      "status": "pass",
+      "actual": 281724000000,
+      "expected": 281724000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2025,
+      "check": "三因素杜邦 ROE = 直接计算 ROE",
+      "status": "pass",
+      "actual": 0.33280824111537427,
+      "expected": 0.3328082411153743,
+      "delta": -5.551115123125783e-17,
+      "unit": "ratio",
+      "tolerance": 1e-12
+    },
+    {
+      "year": 2026,
+      "check": "资产 = 负债 + 权益",
+      "status": "pass",
+      "actual": 758376000000,
+      "expected": 758376000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2026,
+      "check": "毛利润 = 营业收入 − 营业成本",
+      "status": "pass",
+      "actual": 225465000000,
+      "expected": 225465000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2026,
+      "check": "营业利润 = 毛利润 − 已列示经营费用",
+      "status": "pass",
+      "actual": 155237000000,
+      "expected": 155237000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2026,
+      "check": "税前利润 = 营业利润 + 其他损益净额",
+      "status": "pass",
+      "actual": 165934000000,
+      "expected": 165934000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2026,
+      "check": "净利润 = 税前利润 − 所得税",
+      "status": "pass",
+      "actual": 133749000000,
+      "expected": 133749000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2026,
+      "check": "现金净变动 = 经营 + 投资 + 筹资现金流 + 汇率影响",
+      "status": "pass",
+      "actual": -9307000000,
+      "expected": -9307000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2026,
+      "check": "期末现金 = 期初现金 + 现金净变动",
+      "status": "pass",
+      "actual": 20935000000,
+      "expected": 20935000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2026,
+      "check": "现金流量表期末现金 = 资产负债表现金",
+      "status": "pass",
+      "actual": 20935000000,
+      "expected": 20935000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2026,
+      "check": "分部收入合计 = 合并营业收入",
+      "status": "pass",
+      "actual": 331839000000,
+      "expected": 331839000000,
+      "delta": 0,
+      "unit": "USD",
+      "tolerance": 1000000
+    },
+    {
+      "year": 2026,
+      "check": "三因素杜邦 ROE = 直接计算 ROE",
+      "status": "pass",
+      "actual": 0.3403862745048138,
+      "expected": 0.3403862745048138,
+      "delta": 0.0,
+      "unit": "ratio",
+      "tolerance": 1e-12
+    }
+  ],
+  "summary": {
+    "pass": 93,
+    "fail": 0,
+    "na": 7
+  },
+  "source_cross_check": {
+    "counts": {
+      "match": 412,
+      "different": 1,
+      "unavailable": 5,
+      "not_mapped": 61
+    },
+    "differences": [
+      {
+        "year": 2016,
+        "key": "receivables",
+        "report_value": 20636000000,
+        "sec_value": 18277000000,
+        "source_url": "https://www.microsoft.com/investor/reports/ar17/index.html#accounting-policies",
+        "sec_url": "https://www.sec.gov/Archives/edgar/data/789019/000156459017014900/msft-10k_20170630.htm",
+        "explanation": "采用公司 FY2017 Note 1 所列新收入和租赁准则追溯调整值。 SEC 结构化字段对应原列报额 18,277 百万美元；同一 10-K 的会计政策附注披露追溯调整额 20,636 百万美元。"
+      }
+    ]
+  }
+}

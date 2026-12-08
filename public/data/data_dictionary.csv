@@ -1,0 +1,52 @@
+statement,key,name_zh,official_label,value_unit,period_type,notes
+income,revenue,营业收入,Total revenue,USD,fiscal_year,
+income,cost_of_revenue,营业成本,Total cost of revenue,USD,fiscal_year,
+income,gross_profit,毛利润,Gross margin,USD,fiscal_year,
+income,research_and_development,研发费用,Research and development,USD,fiscal_year,
+income,sales_and_marketing,销售与营销费用,Sales and marketing,USD,fiscal_year,
+income,general_and_administrative,一般及行政费用,General and administrative,USD,fiscal_year,
+income,restructuring_expense,减值及重组费用,Restructuring,USD,fiscal_year,单独列报时记录。
+income,operating_income,营业利润,Operating income,USD,fiscal_year,
+income,other_income,其他净收益（费用）,"Other income (expense), net",USD,fiscal_year,
+income,pretax_income,税前利润,Income before income taxes,USD,fiscal_year,
+income,income_tax,所得税费用,Provision for income taxes,USD,fiscal_year,
+income,net_income,净利润,Net income,USD,fiscal_year,
+income,interest_expense,利息费用,Interest expense,USD,fiscal_year,重列为正额费用，来自其他净收益附注，包含公司在该行列报的融资租赁利息。
+balance,assets,总资产,Total assets,USD,instant,
+balance,equity,股东权益,Total stockholders’ equity,USD,instant,
+balance,inventory,存货,Inventories,USD,instant,
+balance,accounts_payable,应付账款,Accounts payable,USD,instant,使用合并资产负债表的应付账款科目。
+balance,cash_and_equivalents,现金及现金等价物,Cash and cash equivalents,USD,instant,
+balance,receivables,应收账款净额,"Accounts receivable, net of allowance for doubtful accounts of $1,040 and $944",USD,instant,
+cash,operating_cash_flow,经营活动现金流净额,Net cash from operations,USD,fiscal_year,
+cash,investing_cash_flow,投资活动现金流净额,Net cash used in investing,USD,fiscal_year,
+cash,financing_cash_flow,筹资活动现金流净额,Net cash used in financing,USD,fiscal_year,
+cash,capital_expenditure,购建固定资产现金支出,Additions to property and equipment,USD,fiscal_year,现金流量表以流出列示，标准化为正额支出；融资租赁取得设备按非现金交易处理。
+cash,depreciation_and_amortization,折旧、摊销及其他调整,"Depreciation, amortization, and other",USD,fiscal_year,包含现金流量表同一行的其他调整，不可视为纯折旧及摊销。
+cash,stock_based_compensation,股权激励费用,Stock-based compensation expense,USD,fiscal_year,
+cash,cash_acquisitions,收购及无形／其他资产净支出,"Acquisition of companies, net of cash acquired and divestitures, and purchases of intangible and other assets",USD,fiscal_year,现金流量表的合并行，FY2025 起行名明确含处置净额。
+cash,cash_dividends,已付现金股息,Common stock cash dividends paid,USD,fiscal_year,
+cash,stock_repurchases,股票回购现金支出,Common stock repurchased,USD,fiscal_year,
+cash,fx_effect,汇率变动影响,Effect of foreign exchange rates on cash and cash equivalents,USD,fiscal_year,
+cash,net_cash_change,现金及现金等价物净变动,Net change in cash and cash equivalents,USD,fiscal_year,
+cash,cash_beginning,期初现金及现金等价物,"Cash and cash equivalents, beginning of period",USD,fiscal_year,
+cash,cash_ending,期末现金及现金等价物,"Cash and cash equivalents, end of period",USD,fiscal_year,
+balance,short_term_investments,短期投资,Short-term investments,USD,instant,
+balance,current_assets,流动资产,Total current assets,USD,instant,
+balance,property_plant_equipment,物业、厂房及设备净额,"Property and equipment, net of accumulated depreciation of $118,691 and $93,653",USD,instant,
+balance,goodwill,商誉,Goodwill,USD,instant,
+balance,intangible_assets,无形资产净额,"Intangible assets, net",USD,instant,
+balance,short_term_debt,短期债务,Current liabilities / subtotal reconciliation,USD,instant,与长期债务的流动部分分别列报。
+balance,current_long_term_debt,一年内到期的长期债务,Current portion of long-term debt,USD,instant,
+balance,current_liabilities,流动负债,Total current liabilities,USD,instant,
+balance,long_term_debt,长期债务,Long-term debt,USD,instant,
+balance,liabilities,总负债,Total liabilities,USD,instant,
+balance,finance_lease_liability,融资租赁负债,Total finance lease liabilities,USD,instant,来自租赁附注，单独保留。
+segments,segment_productivity_revenue,生产力与业务流程收入,Productivity and Business Processes / Revenue,USD,fiscal_year,三年均使用 FY2026 附注所列同口径比较数据。
+segments,segment_productivity_operating_income,生产力与业务流程营业利润,Productivity and Business Processes / Operating income,USD,fiscal_year,三年均使用 FY2026 附注所列同口径比较数据。
+segments,segment_intelligent_cloud_revenue,智能云收入,Intelligent Cloud / Revenue,USD,fiscal_year,三年均使用 FY2026 附注所列同口径比较数据。
+segments,segment_intelligent_cloud_operating_income,智能云营业利润,Intelligent Cloud / Operating income,USD,fiscal_year,三年均使用 FY2026 附注所列同口径比较数据。
+segments,segment_personal_computing_revenue,更多个人计算收入,More Personal Computing / Revenue,USD,fiscal_year,三年均使用 FY2026 附注所列同口径比较数据。
+segments,segment_personal_computing_operating_income,更多个人计算营业利润,More Personal Computing / Operating income,USD,fiscal_year,三年均使用 FY2026 附注所列同口径比较数据。
+segments,geography_us_revenue,美国收入,Geographic revenue / United States (a),USD,fiscal_year,按客户所在地归属。
+segments,geography_other_revenue,其他地区收入,Geographic revenue / Other countries,USD,fiscal_year,按客户所在地归属。

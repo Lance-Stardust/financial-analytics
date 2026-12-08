@@ -1,0 +1,182 @@
+{
+  "company": {
+    "name": "Microsoft Corporation",
+    "ticker": "MSFT",
+    "exchange": "Nasdaq",
+    "cik": "0000789019",
+    "currency": "USD"
+  },
+  "first_year": 2017,
+  "last_year": 2026,
+  "baseline_year": 2016,
+  "sources": [
+    {
+      "id": "companyfacts",
+      "name": "SEC EDGAR Companyfacts — Microsoft Corporation",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+      "report_year": null,
+      "filed": null,
+      "retrieved_on": "2026-12-08",
+      "source_type": "sec_structured",
+      "sha256": "8c1903c041f5c27e86ed15f37debb1f41882b7904bba129ef9edc76478b1e8ea",
+      "sec_url": null,
+      "accession": null
+    },
+    {
+      "id": "submissions",
+      "name": "SEC EDGAR Submissions — Microsoft Corporation",
+      "url": "https://data.sec.gov/submissions/CIK0000789019.json",
+      "report_year": null,
+      "filed": null,
+      "retrieved_on": "2026-12-08",
+      "source_type": "sec_structured",
+      "sha256": "d933284d6500420f349cb78dd9a45f91fecbd7e6b14a03d21dc8fdb61a606302",
+      "sec_url": null,
+      "accession": null
+    },
+    {
+      "id": "submissions-history",
+      "name": "SEC EDGAR Historical Submissions — Microsoft Corporation",
+      "url": "https://data.sec.gov/submissions/CIK0000789019-submissions-001.json",
+      "report_year": null,
+      "filed": null,
+      "retrieved_on": "2026-12-08",
+      "source_type": "sec_structured",
+      "sha256": "d38c5c9b18fd7f7627aff27d9a95f14397ae0dbb56323d30f514f759f48833b0",
+      "sec_url": null,
+      "accession": null
+    },
+    {
+      "id": "msft-2016",
+      "name": "Microsoft 2016 Annual Report",
+      "url": "https://www.microsoft.com/investor/reports/ar16/index.html",
+      "report_year": 2016,
+      "filed": "2016-07-28",
+      "retrieved_on": "2026-12-08",
+      "source_type": "issuer_annual_report",
+      "sha256": "b88080e109816f78186c8d6eec7034546086d5e14722afe80f9514bf43b1c7a9",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312516662209/d187868d10k.htm",
+      "accession": "0001193125-16-662209"
+    },
+    {
+      "id": "msft-2017",
+      "name": "Microsoft 2017 Annual Report",
+      "url": "https://www.microsoft.com/investor/reports/ar17/index.html",
+      "report_year": 2017,
+      "filed": "2017-08-02",
+      "retrieved_on": "2026-12-08",
+      "source_type": "issuer_annual_report",
+      "sha256": "59103b8e7b23f0549b282c6d16572afc95ce5705352f0361de8e1983c4d09ce0",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/789019/000156459017014900/msft-10k_20170630.htm",
+      "accession": "0001564590-17-014900"
+    },
+    {
+      "id": "msft-2018",
+      "name": "Microsoft 2018 Annual Report",
+      "url": "https://www.microsoft.com/investor/reports/ar18/index.html",
+      "report_year": 2018,
+      "filed": "2018-08-03",
+      "retrieved_on": "2026-12-08",
+      "source_type": "issuer_annual_report",
+      "sha256": "f87bdac0d22dbe6118b27b71336828c4c65d3ee943ae90b26ce4be9bc58d3065",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/789019/000156459018019062/msft-10k_20180630.htm",
+      "accession": "0001564590-18-019062"
+    },
+    {
+      "id": "msft-2019",
+      "name": "Microsoft 2019 Annual Report",
+      "url": "https://www.microsoft.com/investor/reports/ar19/index.html",
+      "report_year": 2019,
+      "filed": "2019-08-01",
+      "retrieved_on": "2026-12-08",
+      "source_type": "issuer_annual_report",
+      "sha256": "8e095dabef9ee77b5f35d2ccf53e391b38eec3776c8d7d2805223c8c73ef6fc3",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/789019/000156459019027952/msft-10k_20190630.htm",
+      "accession": "0001564590-19-027952"
+    },
+    {
+      "id": "msft-2020",
+      "name": "Microsoft 2020 Annual Report",
+      "url": "https://www.microsoft.com/investor/reports/ar20/index.html",
+      "report_year": 2020,
+      "filed": "2020-07-30",
+      "retrieved_on": "2026-12-08",
+      "source_type": "issuer_annual_report",
+      "sha256": "b939782ac1746c2400ef35fe2cb8660de3a75231bc8e263f735fe04196741eaa",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/789019/000156459020034944/msft-10k_20200630.htm",
+      "accession": "0001564590-20-034944"
+    },
+    {
+      "id": "msft-2021",
+      "name": "Microsoft 2021 Annual Report",
+      "url": "https://www.microsoft.com/investor/reports/ar21/index.html",
+      "report_year": 2021,
+      "filed": "2021-07-29",
+      "retrieved_on": "2026-12-08",
+      "source_type": "issuer_annual_report",
+      "sha256": "1b6db1bd35aa5c5f6fb5867fb525a951d04844fa49f726af354b70e02b026e2a",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/789019/000156459021039151/msft-10k_20210630.htm",
+      "accession": "0001564590-21-039151"
+    },
+    {
+      "id": "msft-2022",
+      "name": "Microsoft 2022 Annual Report",
+      "url": "https://www.microsoft.com/investor/reports/ar22/index.html",
+      "report_year": 2022,
+      "filed": "2022-07-28",
+      "retrieved_on": "2026-12-08",
+      "source_type": "issuer_annual_report",
+      "sha256": "929b24a9bf4faaa417610223e13b1e72ac28976faec016f7f307425e829491f2",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/789019/000156459022026876/msft-10k_20220630.htm",
+      "accession": "0001564590-22-026876"
+    },
+    {
+      "id": "msft-2023",
+      "name": "Microsoft 2023 Annual Report",
+      "url": "https://www.microsoft.com/investor/reports/ar23/index.html",
+      "report_year": 2023,
+      "filed": "2023-07-27",
+      "retrieved_on": "2026-12-08",
+      "source_type": "issuer_annual_report",
+      "sha256": "5a136f3681efc2136e99ce39add47bc0ae21623b36924ef9e86c9436e8647b2f",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/789019/000095017023035122/msft-20230630.htm",
+      "accession": "0000950170-23-035122"
+    },
+    {
+      "id": "msft-2024",
+      "name": "Microsoft 2024 Annual Report",
+      "url": "https://www.microsoft.com/investor/reports/ar24/index.html",
+      "report_year": 2024,
+      "filed": "2024-07-30",
+      "retrieved_on": "2026-12-08",
+      "source_type": "issuer_annual_report",
+      "sha256": "2b49e38b25f3bea8634b603ad5db64ba0803f27e27f93cc406884e6990974065",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+      "accession": "0000950170-24-087843"
+    },
+    {
+      "id": "msft-2025",
+      "name": "Microsoft 2025 Annual Report",
+      "url": "https://www.microsoft.com/investor/reports/ar25/index.html",
+      "report_year": 2025,
+      "filed": "2025-07-30",
+      "retrieved_on": "2026-12-08",
+      "source_type": "issuer_annual_report",
+      "sha256": "564154a15ac28c0f7f72f304ae26b74c29cfca9f3eafe8d59595776769d621ca",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+      "accession": "0000950170-25-100235"
+    },
+    {
+      "id": "msft-2026",
+      "name": "Microsoft 2026 Annual Report",
+      "url": "https://www.microsoft.com/investor/reports/ar26/index.html",
+      "report_year": 2026,
+      "filed": "2026-07-29",
+      "retrieved_on": "2026-12-08",
+      "source_type": "issuer_annual_report",
+      "sha256": "513b5a3161adde8c8b2e7d0edc6723d34e9c652cc47d4ab43e6eeb84a84370d0",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+      "accession": "0001193125-26-323660"
+    }
+  ]
+}
